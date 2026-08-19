@@ -1,0 +1,8 @@
+void main() {
+  print("Buenas, somos Leonel Jerovsek y Emiliano Nogara.");
+  print("");
+  print("El proyecto que queremos presentar es el mismo");
+  print("que desarrollamos el semestre pasado (Doparti).");
+  print("");
+  print("La idea es seguir desarrollándolo.");
+}
